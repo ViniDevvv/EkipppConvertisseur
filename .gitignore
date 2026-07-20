@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+publish_out/
+
+# Binaires FFmpeg + yt-dlp embarqués (trop gros pour git, >100 Mo pour ffmpeg/ffprobe)
+FFmpegBin/*.exe
+YtDlpBin/*.exe
+
+*.user
+*.suo
+.vs/
